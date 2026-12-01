@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Website</title>
+ <link rel="stylesheet" href="personal-website-styles.css">
+</head>
+<body> 
+<div class="other-other-left-text">
+<nav aria-label="Main navigation">
+<ul style="display: flex; flex-direction: row; gap: 1.0rem; list-style: none; margin: 0; padding: 0;">
+<li><a href="#home"style="color: white;">Home</a></li> |
+<li><a href="#about-me" style="color: white;">About Me</a></li> |
+<li><a href="#portfolio" style="color: white;">Portfolio</a></li> |
+<li><a href="#contact-info" style="color: white;">Contact Info</a></li> |
+<li><a href="#portfolio-gallery" style="color: white;">Portfolio Gallery</a></li> |
+</ul>
+</nav>
+</div>
+<style>
+    body {
+        margin: 0;
+        padding: 1rem;
+        color: #20243a;
+       
+    }
+    body > .other-other-left-text:first-child {
+        max-width: 960px;
+        margin: 1rem auto 0;
+        padding: .8rem;
+        background: #354b77;
+        border: 3px solid #20243a;
+        box-shadow: 5px 5px 0 #e6a8c8;
+    }
+    body > .other-other-left-text:first-child nav a { color: #fff !important; }
+    .retro-profile {
+        --ink: #20243a;
+        --blue: #526da8;
+        --pink: #e6a8c8;
+        --paper: #fffaf0;
+        max-width: 960px;
+        margin: 0 auto 2rem;
+        padding: 1rem;
+        background: #dce8f4;
+        border: 3px solid var(--ink);
+        box-shadow: 5px 5px 0 var(--pink);
+    }
+    .retro-banner {
+        padding: 1.25rem;
+        color: white;
+        background: var(--blue);
+        border: 2px solid var(--ink);
+        text-align: center;
+    }
+    .retro-banner h1 { margin: 0; font-size: 1.8rem; }
+    .retro-banner p { margin: .4rem 0 0; }
+    .retro-columns { display: grid; grid-template-columns: minmax(210px, 1fr) 2fr; gap: 1rem; margin-top: 1rem; }
+    .retro-box { margin-bottom: 1rem; background: var(--paper); border: 2px solid var(--ink); }
+    .retro-box h2 { margin: 0; padding: .5rem .7rem; color: white; background: var(--blue); font-size: 1rem; }
+    .retro-box-content { padding: .8rem; }
+    .retro-profile-photo { display: block; width: 100%; max-width: 200px; height: auto; margin: 0 auto .75rem; border: 3px solid var(--pink); }
+    .retro-badge { display: inline-block; margin: .15rem; padding: .25rem .45rem; background: #e9dff5; border: 1px solid var(--ink); font-size: .8rem; }
+    .retro-facts { margin: 0; padding-left: 1.2rem; }
+    .retro-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: .6rem; }
+    .retro-tile { min-height: 90px; display: grid; place-items: center; padding: .5rem; background: #e9dff5; border: 1px dashed var(--blue); text-align: center; }
+    .retro-profile a { color: #354d87; }
+    @media (max-width: 620px) {
+        body { padding: .5rem; }
+        .retro-columns { grid-template-columns: 1fr; }
+        .retro-profile { padding: .6rem; }
+    }
+</style>
+<main class="retro-profile">
+    <header class="retro-banner" id="home">
+        <h1>Hito_mania020's space</h1>
+        <p>✦ personal page and portfolio · welcome to my corner of the World Wide Web ✦</p>
+    </header>
+    <div class="retro-columns">
+        <aside>
+            <section class="retro-box">
+                <h2>Profile</h2>
+                <div class="retro-box-content">
+                    <img class="retro-profile-photo" src="hito-profile-picture.png" alt="Hito's profile picture.">
+                    <strong>Hito_mania020</strong>
+                    <p>★ Online (but tiredᶻ 𝗓 𐰁) in my own corner of the internet</p>
+                    <span class="retro-badge">dreamer</span><span class="retro-badge">web explorer</span><span class="retro-badge">aspiring stuffed toy maker</span><span class="retro-badge">beginner story writer</span>
+                </div>
+                        <section class="retro-box">
+                <h2>Character Profile</h2>
+                <div class="retro-box-content">
+                    <ul class="retro-facts">
+                        <li>18 years old | 1st year freshman</li>
+                        <li>Course: BSCS</li>
+                        <li>STRENGTHS: <del>Creativity</del>, Product Concepter (with stuffed toys), Curiosity, and Wide Reading</li>
+                        <li>HEART (Mental Fortitude): ★⯪ </li>
+                        <li>JUICE (Creativity and Energy): ★★⯪ </li>
+                        <li>DEFENSE (Physical Endurance): ★★★ </li>
+                        <li>SPEED (Agility): ★★★★ </li>
+                        <li>LUCK: ★⯪ </li>
+                        <li>Pronouns: He/Him</li>
+                    </ul>
+                </div>
+            </section>
+            <section class="retro-box">
+                <h2>At a glance</h2>
+                <div class="retro-box-content">
+                    <ul class="retro-facts">
+                        <li>Favorite color: Purple (like the background)</li>
+                        <li>Current mood: Neutral</li>
+                        <li>Timezone: GMT+8 (in the philippines)</li>
+                    </ul>
+                </div>
+            </section>
+            <section class="retro-box">
+                <h2>Interests</h2>
+                <div class="retro-box-content">
+                    <span class="retro-badge">Web Designing</span><span class="retro-badge">Plushies/Stuffed toys</span><span class="retro-badge">Writing Stories</span><span class="retro-badge">Library of Ruina</span>
+                    <span class="retro-badge">Sewing</span><span class="retro-badge">AVA (Alan Becker)</span><span class="retro-badge">UNDERVERSE</span><span class="retro-badge">ULTRAKILL</span>
+                    <span class="retro-badge">Lacey's Games</span><span class="retro-badge">Cult of the Lamb</span><span class="retro-badge">Rabbit & Steel</span><span class="retro-badge">Limbus Company</span>
+                </div>
+            </section>
+        </aside>
+        <div>
+            <section class="retro-box" id="about-me">
+                <h2>About me</h2>
+                <div class="retro-box-content">
+                    <p>Hey, I'm Hito_mania020!(Ramon!), an introverted shy(?) person that can sometimes be pretty volatile in emotions, but can be a pretty nice friend once you get to know them well, Welcome to my little corner of the internet. ✦</p>
+                    <p>I'm one of those people who enjoys talking about games that i like, such as the ones that are shown in my interests!, but it's not only restricted to games, but also to some animated series-es that i am particularly interested in, and i also talk about my alternate universe stories, or maybe express my emotions through them with other other alternate universes from that one (Such as ones i've made of Rabbit and Steel!, despite not being much of a writer.)</p>
+                    <p>Besides all that personal stuff... I'm quite the product concepter when it comes to the only thing i am interested in, being that of stuffed toys, but not only that, i do quite enjoy experimenting with new things such as maybe experimenting with a new hair pattern design for stuffed toys, although (besides the errors i experience), i enjoy coding websites and learning more about the stuff i need to do to make it work, combining that with a video game that can fit with it's theming can make it visually interesting in a way, creating a little "canned experience" that's in this website.</p>
+                    <p>And finally, another thing about me is that i can probably be too focused on something to the point i burn out, or worry too much about the time that i need to get something done, be it personal for myself or another friend, OR my academic hell (as a trans male had stated of being trapped in something like that)</p>
+                    <p>Anyways, tl;dr i like talking abt my interests, and also stories, i'm also interested in stuffed toys (and concept the said stuffed toys of characters in the style of another game) and also enjoy coding my websites! (while also worrying about deadlines or being unable to get something done.)</p>
+                    <p><strong>Currently:</strong> working on this website, lolz</p>
+                </div>
+            </section>
+                 </section>
+                    </section>
+            <section class="retro-box">    
+            <h2>My skills (Technical and Soft Skills)</h2>
+            <div class="retro-box-content">
+            <h2>Technical Skills</h2>
+            <p>Software and Web Development, Basic Knowledge with C++ and HTML, Knowledge in SQL</p>
+            <h2>Soft Skills</h2>
+            <p>Communication, Teamwork, Adaptability and Resilience, Time management</p>
+            </div>
+            </section>
+            <section class="retro-box">
+            <h2>My Strengths</h2>
+            <div class="retro-box-content">
+            <p>Neuroticism</p>
+            <p>Agreeableness</p>
+            <p>Self Regulation</p>
+            <p>Kindness</p>
+            <p>Visual and Kinesthetic Learner</p>
+            <p>
+            Neuroticism ↔ Agreeableness (emotional changes + sympathetic)
+            Self Regulation + Perserverance (Emotional stability + Endurance)
+            Agreeableness ↔ Kindness (How i relate to others)
+            </p>
+             </div>
+             </section>
+            </section>
+            <section class="retro-box">
+                <h2>Education</h2>
+                <div class="retro-box-content">
+                    <p><strong>Senior Highschool</strong></p>
+                    <ul><li>General Academic Strand (GAS)</li></ul>
+                    <ul><li> Magis Academy | Cainta</li></ul>
+
+                    <p><strong>College (Currently enrolled in)</strong></p>
+                    <ul><li>Bachelor Science in Computer Science (BSCS)</li></ul>
+                    <ul><li>CIIT College of Innovation and Integrated Technology</li></ul>
+                </div>
+            </section>
+            <section class="retro-box" id="portfolio">
+                <h2>Portfolio</h2>
+                <div class="retro-box-content">
+                    <p>The things i had created by myself:</p>
+                    <ul><li>Small decorations for stuffed toys — Although not perfect, i made some decorations or accessories for stuffed toys such as scarves, katanas, firearms, and all that with fabric (They were mainly for Bead (Assassin Rabbit), Magnolia (Heavyblade Rabbit), and XChara)</li>
+                    <ul><li>Rabbit and Steel Alternate Universe Stories — I've also gotten into story writing, most of these are on notepad most are the same types of "third person" stories, except for one which is written in a first person view.</li></ul>
+                    <ul><li>Rabbit and Steel inspired plushies (still a wip) - Not only do i like writing stories about the game, i also planned to make RNS inspired plushies due to me having some of the makeship plushies of 2 rabbits from the game itself</li></ul>
+                </div>
+            </section>
+            <section class="retro-box" id="portfolio-gallery">
+                <h2>Portfolio Gallery</h2>
+                <p>The plush accessories i had made</p>
+                <div class="retro-box-content retro-gallery">
+                    <div class="retro-tile"><img src="Images/Magnolia Gauntlets.png" alt="Magnolia's Gauntlets" width="100"></div>
+                    <div class="retro-tile"><img src="Images/Bead's scarf, and revolver.png" alt="Bead's revolver and her scarf at the front" width="100"></div>
+                    <div class="retro-tile"><img src="Images/Bead's Katana at the back (with scarf).png" alt="Bead's katana that's hanging on the back, with her scarf" width="100"></div>
+                    <div class="retro-tile"><img src="Images/XChara Bag.png" alt="XChara's bag at the front with handsewn designs" width="100"></div>
+                    <div class="retro-tile"><img src="Images/XChara Bag (back).png" alt="XChara's bag at the back with it's different handsewn designs" width="100"></div>
+                </div>
+                <p>The Rabbit and Steel stories i made (might wanna zoom in if you wanna read)</p>
+                <div class="retro-box-content retro-gallery"> 
+                <div class="retro-tile"><img src="Images/Sakurako Backstory.png" alt="The backstory of Sakurako, one of bead's friends" width="250"></div>
+                <div class="retro-tile"><img src="Images/Bead's Backstory.png" alt="The backstory of Bead when Sakurako had disappeared" width="270" height="420"></div>
+                </div>
+               <div class="retro-box-content retro-gallery">
+                <div class="retro-tile"><img src="Images/Sakurako Diary Entry.png" alt="A diary entry from Sakurako within the facility." width="570"></div>
+               </div>
+               
+            </section>
+              <section class="retro-box">
+              <h2>Creative Outputs</h2>
+              <div class="retro-box-content retro-gallery">
+            <div class="retro-tile"><img src="Images/Strengths Map.png" alt="" width="200"></div>
+            <div class="retro-tile"><img src="Images/RNS Themed Business Card .png" alt="" width="250"></div>
+            </div>
+            <div class="retro-box-content retro-gallery">
+            <div class="retro-tile"><img src="Images/Self Development plan 1.png" alt="" width="250"></div>
+            <div class="retro-tile"><img src="Images/Self Development Plan 2 Creative Progress Report.png" alt="" width="250"></div>
+            </div>
+            <li><a href='file:///C:/Users/cjoyc/OneDrive/Desktop/My%20Personal%20Website%20(only%20website%20part)/Images/PDF%20Documents/Ramon%20Chrys%20A.%20Magat%20My%20Career%20Goals.pdf'><li><p>For career goals, click here</p></li></a>
+            <li><a href='https://docs.google.com/spreadsheets/d/1V4o4JBiHt0o8lDizaN1N2YxW18BeUrS1KXVwktIq8BY/edit?usp=sharing'><p>For Self Development Plan 1, Click here</p></li></a>
+            <li><a href='https://docs.google.com/spreadsheets/d/1iY2-xcq1fJ8FuQvcz7S_dcN1PvvWWF6VeH_Y3t_xamY/edit?usp=sharing'><p>And For Self Development Plan 2, Click here</p></li></a>
+            
+            <section class="retro-box" id="contact-info">
+                <h2>Contact Info</h2>
+                <h4>If you wanna stay in touch with me, though i usually prefer talking through online than face to face.</h4>
+                <div class="retro-box-content">
+                <p>Full Name: Ramon Chrys A. Magat</p>
+                <p>Phone number: +63 969-101-4343</p>
+                <p>Email: rchrys0808@yahoo.com</p>
+                <p><a href="https://discord.com/users/783283401351757856">Discord (i'm more active here)</a></p>
+                <p>note: if the discord link to my profile doesn't work, add me via my username: monching009</p>
+                 <p><a href="https://github.com/monching009">Github (Have a look around)</a></p>
+                </section>
+                   <section class="retro-box" id="contact-info">
+                <h2>Social Media links and accounts</h2>
+                <h4>Perhaps you want to see what i'm up to on social media?</h4>
+                <div class="retro-box-content">
+                    <p><a href="https://x.com/cjoyce1126">My twitter | @cjoyce1126</a></p> 
+                    <p><a href="https://bsky.app/profile/monching009.bsky.social">My Bluesky | @monching009.bsky.social</a></p>
+                    (Youtube is @cjoyce1126, while tiktok is @monching0091)
+                </section>
+                </div>
+            </section>
+        </div>
+    </div>
+</main>
+</div>
+<audio controls id="bgAudio" autoplay loop>
+  <source src="OMORI OST - 013 A Home For Flowers (Tulip).mp3" type="audio/mpeg">
+</audio>
+<script>
+  const audio = document.getElementById('bgAudio');
+  // Set volume to 40% (range is 0.0 to 1.0)
+  audio.volume = 0.4;
+</script>
+</nav>
+</ul>
+</div>
+</nav>
+</body>
+</html>
